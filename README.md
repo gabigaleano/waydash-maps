@@ -1,6 +1,6 @@
-# RutaLink maps
+# Waydash maps
 
-Offline data for RutaLink, one region per release. Currently: **Argentina**.
+Offline data for Waydash, one region per release. Currently: **Argentina**.
 
 Each release holds the files the app downloads:
 
