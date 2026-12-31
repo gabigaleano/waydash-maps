@@ -17,6 +17,8 @@ Toll booths come from OpenStreetMap. Since 2026-12-26, the road around each boot
 
 Red-light and speed cameras come from OpenStreetMap and, since 2026-12-21, from official lists: the City of Buenos Aires, the Province of Buenos Aires (provincial and national routes, not municipal streets) and the national road safety agency (national routes). Some are still missing, and many have no direction on record. In the City, video cameras count as red-light cameras only when they stand next to a signalised crossing.
 
+Fuel stations come from OpenStreetMap. Since 2026-12-31, brands are corrected where Argentina's Energy Secretariat and Overture Maps agree against it, with a recent enough price report. Some may still be missing or show an old brand.
+
 ## License and credits
 
 - Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), from the [Geofabrik](https://download.geofabrik.de/) Argentina extract. These databases are derived from it and are available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
@@ -24,5 +26,6 @@ Red-light and speed cameras come from OpenStreetMap and, since 2026-12-21, from 
 - Cameras in the City of Buenos Aires: Gobierno de la Ciudad de Buenos Aires, [Cámaras fijas de control vehicular](https://data.buenosaires.gob.ar/dataset/camaras-fijas-control-vehicular) and [Semáforos](https://data.buenosaires.gob.ar/dataset/semaforos), BA Data, [CC BY 2.5 AR](https://creativecommons.org/licenses/by/2.5/ar/).
 - Cameras on routes of the Province of Buenos Aires: Ministerio de Transporte de la Provincia de Buenos Aires, [equipos de constatación](https://infraccionesba.gba.gob.ar/equiposDeConstatacion).
 - Cameras on national routes: Agencia Nacional de Seguridad Vial, [radares autorizados](https://www.argentina.gob.ar/seguridadvial/radares-fijos-y-moviles-autorizados-para-operar-en-rutas-nacionales), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Fuel station brands and addresses: Secretaría de Energía de la Nación, [Precios en surtidor, Res. 314/2016](https://datos.energia.gob.ar/dataset/precios-en-surtidor), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), checked against [Overture Maps Foundation](https://overturemaps.org/) places, [CDLA Permissive 2.0](https://cdla.dev/permissive-2-0/) (its text is in each release that uses them).
 
 Provided as is, with no warranty.
